@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUNGLE LEOPARD Products Showcase</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            /* Background Image */
+            background-image: url('https://img.freepik.com/premium-vector/exotic-pattern-with-tropical-leaves-background_43605-2363.jpg');
+            background-repeat: repeat;
+            background-size: auto;
+            background-attachment: fixed;
+            background-color: #f4f4f4;
+        }
+
+        /* --- HEADER STYLES --- */
+
+        .header-wrap {
+            position: relative;
+            height: 250px; /* Define a fixed height for the header */
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            /* Ensure text aligns centrally vertically */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #header-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures video covers the entire header area */
+            z-index: 1;
+        }
+        
+        /* Dark Overlay to make text readable over bright videos */
+        .header-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black */
+            z-index: 2;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 3; /* Content must be above the video and overlay */
+            width: 100%; /* Needed for centered text to work */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .logo {
+            max-width: 150px; /* Logo size */
+            height: auto;
+            margin: 0 15px; /* Space around the logos */
+        }
+        
+        .emblem-logo {
+            max-width: 150px; /* Emblem size */
+            height: auto;
+            margin: 0 15px; 
+        }
+
+        .brand-title {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: bold;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            text-shadow: 0 0 100px rgba(0, 0, 0, 1);
+        }
+        /* --- END HEADER STYLES --- */
+
+
+        /* Main Content & Product Card Styles */
+        .product-list-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .product-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 500px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .product-media {
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+        }
+        
+        .product-image {
+            width: 90%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .product-video {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-top: 15px;
+        }
+
+        .youtube-embed {
+            width: 100%;
+            height: 280px; 
+            margin-top: 15px;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-name {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 1.5em;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .product-description {
+            font-size: 1em;
+            line-height: 1.5;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        
+
+        
+    </style>
+</head>
+<body>
+
+    <div class="header-wrap">
+        <video id="header-video" autoplay loop muted playsinline poster="https://v6-file.globalso.com/upload/p/1211/file/2024-07/jl-v3-english-version.mp4">
+            <source src="https://v6-file.globalso.com/upload/p/1211/file/2024-07/jl-v3-english-version.mp4" type="video/mp4">
+            </video>
+        
+        <div class="header-overlay"></div>
+
+        <header class="header-content">
+            <img
+                src="https://ecdn6.globalso.com/upload/p/1211/image_other/2024-06/untitled-1-1.png"
+                alt="JUNGLE LEOPARD Emblem"
+                class="emblem-logo"
+            >
+            
+            <h1 class="brand-title">JUNGLE LEOPARD</h1>
+            
+            <img
+                src="https://ecdn6.globalso.com/upload/p/1211/image_other/2024-06/untitled-1-1.png"
+                alt="JUNGLE LEOPARD Logo"
+                class="logo"
+            >
+        </header>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const videoElement = document.getElementById('header-video');
+            
+            // This is the most reliable way to initiate playback for background videos
+            videoElement.play().catch(error => {
+                console.error("Header video playback prevented:", error);
+            });
+        });
+    </script>
+    
+    <div class="product-list-container">
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://hoanglongcomputer.vn/media/product/5576-z6667479468013_1de955b82f7b87a9d0eb2509cd3a1027.jpg" 
+                    alt="JUNGLE LEOPARD MS-01 BLACK PC Case" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD MS-01 BLACK</h2>
+                <p class="product-price"> PRICE: 38$</p>
+                <p class="product-description">
+                   Micro ATX / ITX Case – Key Features
+
+Dimensions: 460×220×403mm
+
+Cooling: Up to 9 fans (Top: 3×120/2×140, Side: 2×120, Bottom: 3×120, Rear: 1×120)
+
+Liquid Cooling: Top 360/280/240mm, Side 240mm, Rear 120mm
+
+Compatibility: GPU 420mm, CPU cooler 174mm, PSU 240mm, Cable space 21mm
+
+Storage: 2×3.5" HDD + 2×2.5" SSD/HDD
+
+Front I/O: 1×USB 3.0, 1×USB 2.0, Audio combo jack
+                </p>
+               
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://scontent.fbey4-2.fna.fbcdn.net/v/t39.30808-6/507607085_1879983309520329_4192270151848877454_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9QsAMegsejUQ7kNvwGolPPx&_nc_oc=Adk6uPzoTddptOsZcIr2ZadRStuDBMMB9jDg1JJTJyHW-K20pjge6p8-Zvlwpkf-bCs&_nc_zt=23&_nc_ht=scontent.fbey4-2.fna&_nc_gid=bmiNx1G7yLROrbImLPFUzQ&oh=00_Afht0YEwzB-KqWEPbEz-ec_0MI_DK-vu1_8PQHyoMCPW0A&oe=6923CCCE" 
+                    alt="JUNGLE LEOPARD MS-01 WHITE PC Case" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD MS-01 WHITE</h2>
+                <p class="product-price">PRICE: 40$ </p>
+                <p class="product-description">
+Micro ATX / ITX Case – Key Features
+
+Dimensions: 460×220×403mm
+
+Cooling: Up to 9 fans (Top: 3×120/2×140, Side: 2×120, Bottom: 3×120, Rear: 1×120)
+
+Liquid Cooling: Top 360/280/240mm, Side 240mm, Rear 120mm
+
+Compatibility: GPU 420mm, CPU cooler 174mm, PSU 240mm, Cable space 21mm
+
+Storage: 2×3.5" HDD + 2×2.5" SSD/HDD
+
+Front I/O: 1×USB 3.0, 1×USB 2.0, Audio combo jack
+                </p>                </p>
+                
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ecdn6.globalso.com/upload/p/1211/image_other/2025-07/untitled-2-2.png" 
+                    alt="JUNGLE LEOPARD Proflow 360 LCDLiquid Cooler" 
+                    class="product-image"
+                >
+
+                <video class="product-video"
+                    loop 
+                    muted 
+                    controls 
+                    autoplay
+                    playsinline 
+                    poster="https://ecdn6.globalso.com/upload/p/1211/image_other/2025-07/untitled-2-2.png"
+                >
+                    <source src="https://v6-file.globalso.com/upload/p/1211/video/2025-07/video-background.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD Proflow 360 LCD Liquid Cooler</h2>
+                <p class="product-price">PRICE: 95$</p>
+                <p class="product-description">
+                    JUNGLE LEOPARD Proflow 360 LCD Liquid Cooler HD resolutions (960x480 pixels) and a 270° three-speed rotation, making it compatible with any case. It supports rich software functions for uploading pictures, videos, animations, and monitoring temperature or adjusting lighting.
+                </p>
+               
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://m.media-amazon.com/images/I/61YsPJ-WicL._AC_UF350,350_QL80_.jpg" 
+                    alt="TK1 360P Primary View" 
+                    class="product-image"
+                >
+                 <img 
+                    src="https://m.media-amazon.com/images/I/61xtL5sSJjL._AC_UF894,1000_QL80_.jpg" 
+                    alt="TK1 360P Feature View" 
+                    class="product-image"
+                    style="margin-top: 15px;"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">Jungle Leopard TK1 360P ARGB CPU Liquid Cooler</h2>
+                <p class="product-price">PRICE: 50$</p>
+                <p class="product-description">
+                    **Description:** The TK1 360P provides powerful and reliable liquid cooling for your CPU, featuring vibrant Addressable RGB (ARGB) lighting to customize your gaming or workstation build. Experience excellent thermal performance with striking visual effects.
+                </p>
+               
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ecdn6.globalso.com/upload/p/1211/image_other/2025-04/2-46.jpg" 
+                    alt="JUNGLE LEOPARD K400PRO Front View" 
+                    class="product-image"
+                >
+                 <img 
+                    src="https://ecdn6.globalso.com/upload/p/1211/image_other/2025-04/1-52.jpg" 
+                    alt="K400PRO Feature View" 
+                    class="product-image"
+                    style="margin-top: 15px;"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD K400PRO</h2>
+                <p class="product-price">PRICE: 14$ BLACK / 15$ WHITE </p>
+                <p class="product-description">
+                    **Description:** The K400PRO series delivers optimized thermal efficiency and a sleek, modern design. This component is engineered for performance, ensuring your system runs cool under heavy load while maintaining a premium aesthetic.
+                </p>
+                
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://www.goldonecomputer.com/image/cache/catalog/Products/Cooler/Air%20Cooler/K400-500x500.jpg" 
+                    alt="JUNGLE LEOPARD K400 Air Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD K400</h2>
+                <p class="product-price"> PRICE: 11$</p>
+                <p class="product-description">
+                    **Description:** The K400 is a high-performance CPU air cooler designed for efficiency and silence. It features a robust tower design to quickly dissipate heat, ensuring stable performance for gaming and intensive applications.
+                </p>
+                
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://m.media-amazon.com/images/I/614gLqwH4PL.jpg" 
+                    alt="JUNGLE LEOPARD S40 Air Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD S40</h2>
+                <p class="product-price">PRICE: 10$ </p>
+                <p class="product-description">
+                    **Description:** The S40 is an affordable, yet capable CPU air cooler perfect for mainstream builds. It offers reliable thermal management and a compact design, making it an excellent upgrade over stock cooling solutions.
+                </p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://image.makewebcdn.com/makeweb/m_1920x0/lMbmQ3JR6/DefaultData/LWC_A200_PLUS.jpg" 
+                    alt="JUNGLE LEOPARD A200 PLUS CPU Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD A200 PLUS</h2>
+                <p class="product-price">PRICE: 7$</p>
+                <p class="product-description">
+                    **Description:** The A200 PLUS is a premium cooling solution featuring sleek lines and powerful fans for maximum heat dissipation. It's designed for high-performance processors, combining superior cooling capacity with the distinctive JUNGLE LEOPARD aesthetic.
+                </p>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ecdn6.globalso.com/upload/p/1211/image_other/2025-04/5-17.jpg" 
+                    alt="JUNGLE LEOPARD K200 Air Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD K200</h2>
+                <p class="product-price">PRICE: 9$</p>
+                <p class="product-description">
+                    **Description:** The K200 delivers efficient and focused cooling performance in a compact form factor. Its optimized design ensures reliable thermal management for a wide range of desktop builds without compromising on the JUNGLE LEOPARD quality.
+                </p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://www.games-store.ae/web/image/product.product/12598/image_1024/%5BGS2825%5D%20Secondary%20Screen%209.16%20Inch%20Black%20JUNGLE%20LEOPARD?unique=b9d95e3" 
+                    alt="JUNGLE LEOPARD 9.16 INCH SCREEN" 
+                    class="product-image"
+                >
+                
+                <iframe
+                    class="youtube-embed"
+                    src="https://www.youtube.com/embed/qjkdiD83Ig4"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                    title="Jungle Leopard Pro Flow 360mm AIO 5.5 inches Screen + 9.16 inches Secondary Screen"
+                ></iframe>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD 9.16 INCH SCREEN</h2>
+                <p class="product-price">Price: 50$ </p>
+                <p class="product-description">
+                    **Description:** This 9.16-inch secondary screen is a versatile display, often used for PC monitoring, system statistics, or custom visual elements. (The video shows it used alongside the Proflow 360mm AIO cooler).
+                </p>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ae01.alicdn.com/kf/S5e4fa2819a01405aa676283a652aaeddG.png" 
+                    alt="JUNGLE LEOPARD Interstellar V4 FAN" 
+                    class="product-image"
+                >
+
+                <video class="product-video"
+                    loop 
+                    muted 
+                    controls 
+                    autoplay
+                    playsinline 
+                    poster="https://ae01.alicdn.com/kf/S5e4fa2819a01405aa676283a652aaeddG.png"
+                >
+                    <source src="https://video.aliexpress-media.com/play/u/ae_sg_item/729081864/p/1/e/6/t/10301/5000264762597.mp4?from=chrome&definition=h265" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD Interstellar V4 MAGNETIC Digital Display Speed</h2>
+                <p class="product-price">PRICE1: 9$</p>
+                <p class="product-description">
+                    **Description:** The Interstellar V4 is an advanced cooler featuring a digital display to show real-time fan speed and temperature data. It combines exceptional cooling performance with functional aesthetic monitoring for PC enthusiasts.
+                </p>
+                <a href="#" class="contact-button">Inquire Now</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://m.media-amazon.com/images/I/51BVuXvPXDL.jpg" 
+                    alt="JUNGLE LEOPARD INTERSTELLER V2 Fans" 
+                    class="product-image"
+                >
+                
+                <video class="product-video"
+                    loop 
+                    muted 
+                    controls 
+                    autoplay
+                    playsinline 
+                    poster="https://m.media-amazon.com/images/I/51BVuXvPXDL.jpg"
+                >
+                    <source src="https://video.aliexpress-media.com/play/u/ae_sg_item/3000000530111/p/1/e/6/t/10301/5000267368371.mp4?from=chrome&definition=h265" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD INTERSTELLER V2 MAGNETIC FANS REVERSE/FORWARD</h2>
+                <p class="product-price">PRICE1: 5$ </p>
+                <p class="product-description">
+                    **Description:** The Intersteller V2 fans offer revolutionary airflow control with reverse and forward direction capabilities, allowing builders to optimize push/pull configurations and eliminate negative pressure while maintaining a uniform look.
+                </p>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ae01.alicdn.com/kf/S3d4d862ce395494783b8199d9395d43c7.png" 
+                    alt="Jungle Leopard Prism 6max Fans" 
+                    class="product-image"
+                >
+                
+                <video class="product-video"
+                    loop 
+                    muted 
+                    controls 
+                    autoplay
+                    playsinline 
+                    poster="https://ae01.alicdn.com/kf/S3d4d862ce395494783b8199d9395d43c7.png"
+                >
+                    <source src="https://video.aliexpress-media.com/play/u/ae_sg_item/3000000530111/p/1/e/6/t/10301/5000232714501.mp4?from=chrome&definition=h265" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">Jungle Leopard Prism 6max FORWARD/REVERSE FANS</h2>
+                <p class="product-price">PRICE1:3$</p>
+                <p class="product-description">
+                    **Description:** The Prism 6max fans combine customizable ARGB lighting with flexible forward/reverse airflow technology. These fans simplify cable management and allow precise control over air pressure and aesthetics inside your PC case.
+                </p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ducthinhpc.vn/wp-content/uploads/2024/06/z5559678954623_e55f44dffe60ca4d5012330ce3920a93.jpg" 
+                    alt="JUNGLE LEOPARD F6 WHITE/BLACK CPU Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD F6 WHITE/BLACK</h2>
+                <p class="product-price">Price: 2$ B / 2$ W
+                <p class="product-description">
+                    **Description:** The F6 series offers a sleek, dual-tone white and black design combined with powerful air cooling performance. This aesthetic cooler is built for users seeking both top-tier thermal management and striking visual appeal.
+                </p>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ae01.alicdn.com/kf/S87c23416118a4c1699c3540e28343e0fx.png" 
+                    alt="JUNGLE LEOPARD STARLINK 360 Digital Cooler" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD STARLINK 360 Digital</h2>
+                <p class="product-price">PRICE1: 20$ 360 / 15$ 240 </p>
+                <p class="product-description">
+                    **Description:** The STARLINK 360 Digital is a high-performance liquid cooler featuring a customizable digital display on the pump head for monitoring system stats or personalizing your build with custom images and GIFs.
+                </p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://ae01.alicdn.com/kf/S19ca0fab46f64feea11252977c1e70fb7.jpg" 
+                    alt="JUNGLE LEOPARD INTERSTELLER V3 Fans" 
+                    class="product-image"
+                >
+                
+                <video class="product-video"
+                    loop 
+                    muted 
+                    controls 
+                    autoplay
+                    playsinline 
+                    poster="https://ae-pic-a1.aliexpress-media.com/kf/S19ca0fab46f64feea11252977c1e70fb7.jpg_220x220q75.jpg_.avif"
+                >
+                    <source src="https://video.aliexpress-media.com/play/u/ae_sg_item/3000000530111/p/1/e/6/t/10301/5000128280920.mp4?from=chrome&definition=h265" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD INTERSTELLAR V3 MAGNETIC REVERSEABLE FANS</h2>
+                <p class="product-price">PRICE: 10$ </p>
+                <p class="product-description">
+                    **Description:** The Interstellar V3 fans provide the ultimate control over airflow direction with built-in reverseable operation. This allows for clean aesthetics on intake fans while offering superior cooling flexibility for any high-performance case layout.
+                </p>
+                </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://down-my.img.susercontent.com/file/my-11134207-7r98u-lwbsy7lgn97u35" 
+                    alt="JUNGLE LEOPARD ARGB CONTROLLER 9 HUB" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD ARGB CONTROLLER 9 HUB</h2>
+                <p class="product-price">PRICE: 5$</p>
+                <p class="product-description">
+                    **Description:** This centralized 9-port ARGB controller hub simplifies cable management and synchronization for all your Addressable RGB components, ensuring seamless lighting effects across multiple fans and devices within your JUNGLE LEOPARD ecosystem.
+                </p>
+               
+            </div>
+        </div>
+
+
+    </div>
+                
+            </div>
+        </div>
+
+
+    </div>
+    </div>
+        </div>
+
+
+        <div class="product-card">
+            <div class="product-media">
+                <img 
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpfJ7gWgp-AOAzFnHDZK-kLHI_df9_63ZKIQ&s" 
+                    alt="JUNGLE LEOPARD VC-003 Vertical GPU Mount/Holder" 
+                    class="product-image"
+                >
+            </div>
+
+            <div class="product-info">
+                <h2 class="product-name">JUNGLE LEOPARD VC-003 5 CM TO 12 CM</h2>
+                <p class="product-price">PRICE: 5$</p>
+                <p class="product-description">
+                    **Description:** The VC-003 appears to be an adjustable bracket or vertical support solution (like a GPU holder) ensuring stability for large graphics cards or other heavy components in your PC build, offering a clean, professional look.
+                </p>
+             
+            </div>
+        </div>
+
+
+    </div>
+    
+    <footer style="text-align: center; padding: 20px; background-color: rgba(0, 0, 0, 0.8); color: #fff; margin-top: 40px;">
+        <p>&copy; 2025 JUNGLE LEOPARD. All rights reserved. | Contact for wholesale and OEM inquiries.</p>
+    </footer>  
+
+</body>
+</html>
